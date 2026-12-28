@@ -1,0 +1,47 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151a2b);--ink:light-dark(#1b2136,#e9ebf5);--soft:light-dark(#58607c,#a9b0cb);--link:light-dark(#3c50a0,#a9b8ff);--line:light-dark(#dadeec,#323a57);--wash:light-dark(#eceffa,#1f2640)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Roboto,system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,.brand{font-family:"League Spartan","Avenir Next","Century Gothic",sans-serif;line-height:1.1;text-wrap:balance}
+h2{font-size:30px;margin:0 0 20px}
+h3{font-size:22px;margin:0}
+h3 a{text-decoration:none}h3 a:hover{text-decoration:underline}
+header{background:#465796;color:#fff}
+header a{color:#fff}
+header nav{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;max-width:1120px;margin:auto;padding:12px 20px}
+header nav a{padding:8px 0;text-decoration:none}header nav a:hover{text-decoration:underline}
+.brand{font-size:24px;font-weight:700;margin-right:auto}
+.hero{background:linear-gradient(#4f63b0,#3a4265);overflow:hidden}
+.hero nav{justify-content:flex-end}
+.wordmark{max-width:1120px;margin:auto;padding:12px 20px 0;height:clamp(250px,56vw,600px);text-align:center}
+.wordmark h1,.wordmark span{display:block;margin:0;font:700 clamp(40px,13.2vw,154px)/.92 "League Spartan","Avenir Next","Century Gothic",sans-serif;text-transform:uppercase;white-space:nowrap;letter-spacing:-.01em}
+.tag{margin:0 0 14px;font-size:clamp(17px,2.2vw,24px)}
+main{max-width:1120px;margin:auto;padding:0 20px}
+section{padding:44px 0}
+.intro>p{font-size:20px;max-width:44em;margin:0 0 24px}
+.subscribe{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.subscribe a{display:block;padding:9px 18px;border-radius:6px;background:var(--wash);text-decoration:none;font-weight:500}
+.subscribe a:hover{text-decoration:underline}
+.latest{background:var(--wash);padding:32px;border-radius:10px}
+.latest h2{font-size:20px;margin-bottom:14px}.latest h3{font-size:32px}
+.latest p{max-width:44em}
+audio{display:block;width:100%}
+.meta{color:var(--soft);font-size:15px;margin:6px 0 10px}
+.season ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:32px 40px}
+.season li{border-top:1px solid var(--line);padding-top:18px}
+.season li p:last-child{margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+article{max-width:720px;margin:auto;padding:48px 0 32px}
+article h1{font-size:clamp(34px,6vw,52px);margin:0}
+article h2{margin-top:44px}
+.player{position:sticky;top:0;padding:14px 0;background:var(--bg)}
+.transcript{padding:0}
+.transcript p{display:grid;grid-template-columns:56px 1fr;gap:12px;margin:0 0 12px}
+.transcript .note{display:block;color:var(--soft)}
+.transcript button{font:15px/1.8 Roboto,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--link);background:none;border:0;padding:0;text-align:left;align-self:start;cursor:pointer}
+.transcript button:hover{text-decoration:underline}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;max-width:720px;margin:0 auto 48px}
+.more a{padding:16px 20px;border-radius:8px;background:var(--wash);text-decoration:none;font-weight:500}
+.more small{display:block;color:var(--soft);font-weight:400;font-size:14px}
+footer{display:flex;flex-wrap:wrap;gap:0 32px;justify-content:space-between;max-width:1120px;margin:24px auto 0;padding:16px 20px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
